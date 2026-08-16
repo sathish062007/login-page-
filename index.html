@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Codenexa | Premium Corporate IT, Software & AI Solutions</title>
+  <meta name="description" content="Codenexa is a premier corporate IT agency specializing in custom web applications, mobile apps, UI/UX design, AI solutions, and digital marketing.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/login.css">
+  <link rel="stylesheet" href="css/requirement.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION BAR
+       ========================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-wrapper">
+      <a href="#" class="brand-logo" id="logo-home-link">
+        <img src="assets/images/logo.svg" alt="Codenexa Logo">
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#" class="nav-link active" data-view="view-landing">Home</a></li>
+        <li><a href="#services" class="nav-link" data-scroll="services">Services</a></li>
+        <li><a href="#" class="nav-link" data-view="view-requirement">Submit Requirement</a></li>
+        <li><a href="#why-us" class="nav-link" data-scroll="why-us">Why Codenexa</a></li>
+        <li><a href="#contact" class="nav-link" data-scroll="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="user-badge" id="user-badge" style="display: none;">
+          <i class="fa-solid fa-circle-check"></i>
+          <span id="logged-in-contact">Verified User</span>
+        </div>
+        <button class="btn btn-primary" id="header-auth-btn">
+          <i class="fa-solid fa-user-lock"></i> Client Login
+        </button>
+        <button class="mobile-toggle-btn btn btn-secondary" id="mobile-nav-toggle" style="display: none; padding: 0.5rem 0.8rem;">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN SPA CONTENT WRAPPER -->
+  <main id="app-main">
+
+    <!-- ==========================================
+         VIEW 1: LANDING PAGE
+         ========================================== -->
+    <section id="view-landing" class="spa-view active">
+      <!-- HERO BANNER -->
+      <div class="hero-section">
+        <div class="container">
+          <div class="hero-tag">
+            <i class="fa-solid fa-bolt"></i> Next-Gen Corporate IT & Software Engineering
+          </div>
+          <h1 class="hero-title">
+            Transforming Ideas Into <span class="text-gradient">Scalable Digital Architecture</span>
+          </h1>
+          <p class="hero-description">
+            Codenexa delivers enterprise-grade Web Applications, AI Solutions, Mobile Apps, UI/UX, and Strategic Digital Growth for ambitious global brands.
+          </p>
+          <div class="hero-cta-group">
+            <button class="btn btn-primary btn-lg" id="hero-submit-req-btn">
+              <i class="fa-solid fa-paper-plane"></i> Tell Us What You Need
+            </button>
+            <a href="#services" class="btn btn-secondary btn-lg">
+              <i class="fa-solid fa-layer-group"></i> Explore Services
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SERVICES SHOWCASE -->
+      <section class="section-padding" id="services">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-subtitle">Our Capabilities</span>
+            <h2 class="section-title">Comprehensive Tech & Design Solutions</h2>
+            <p style="color: var(--text-muted);">From concept to deployment, we build secure, responsive, and high-performance digital products.</p>
+          </div>
+
+          <div class="services-grid">
+            <!-- Service 1 -->
+            <div class="glass-card service-card">
+              <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+              <h3>New Website Development</h3>
+              <p>Custom, high-speed, SEO-optimized web platforms built with modern frameworks and pixel-perfect design systems.</p>
+            </div>
+            <!-- Service 2 -->
+            <div class="glass-card service-card">
+              <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+              <h3>Existing Website Upgrade</h3>
+              <p>Performance optimization, UI/UX modern overhaul, code refactoring, and security enhancements for current websites.</p>
+            </div>
+            <!-- Service 3 -->
+            <div class="glass-card service-card">
+              <div class="service-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+              <h3>Mobile App Development</h3>
+              <p>Cross-platform iOS and Android mobile apps designed for seamless user engagement and robust backend connectivity.</p>
+            </div>
+            <!-- Service 4 -->
+            <div class="glass-card service-card">
+              <div class="service-icon"><i class="fa-solid fa-pen-nib"></i></div>
+              <h3>UI/UX Design</h3>
+              <p>Human-centered user experience design, interactive wireframes, and modern design systems created in Figma.</p>
+            </div>
+            <!-- Service 5 -->
+            <div class="glass-card service-card">
+              <div class="service-icon"><i class="fa-solid fa-palette"></i></div>
+              <h3>Canva Graphic Design</h3>
+              <p>High-converting marketing banners, social media assets, pitch decks, and brand identity materials.</p>
+            </div>
+            <!-- Service 6 -->
+            <div class="glass-card service-card">
+              <div class="service-icon"><i class="fa-solid fa-video"></i></div>
+              <h3>AI Generated Video</h3>
+              <p>AI-driven promotional videos, spokesperson avatars, and automated video content creation for social platforms.</p>
+            </div>
+            <!-- Service 7 -->
+            <div class="glass-card service-card">
+              <div class="service-icon"><i class="fa-solid fa-robot"></i></div>
+              <h3>AI Application Development</h3>
+              <p>Custom LLM integration, AI chatbots, predictive analytics tools, and automated workflow intelligence.</p>
+            </div>
+            <!-- Service 8 -->
+            <div class="glass-card service-card">
+              <div class="service-icon"><i class="fa-solid fa-chart-line"></i></div>
+              <h3>Digital Marketing & SEO</h3>
+              <p>Data-driven search engine optimization, performance ad management, and strategic lead generation campaigns.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHY CODENEXA -->
+      <section class="section-padding" id="why-us" style="background: rgba(13, 19, 34, 0.4);">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-subtitle">Why Partner With Us</span>
+            <h2 class="section-title">Engineered For Excellence</h2>
+          </div>
+          <div class="services-grid">
+            <div class="glass-card service-card">
+              <div class="service-icon"><i class="fa-solid fa-shield-halved"></i></div>
+              <h3>Enterprise Security</h3>
+              <p>Strict data privacy protocols, secure backend infrastructure, and encrypted communications.</p>
+            </div>
+            <div class="glass-card service-card">
+              <div class="service-icon"><i class="fa-solid fa-stopwatch"></i></div>
+              <h3>Rapid Turnaround</h3>
+              <p>Agile development sprints ensuring fast time-to-market without compromising code quality.</p>
+            </div>
+            <div class="glass-card service-card">
+              <div class="service-icon"><i class="fa-solid fa-headset"></i></div>
+              <h3>Dedicated Support</h3>
+              <p>Direct communication channels via WhatsApp and Email (`codenexa11@gmail.com` / `8838303167`).</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+
+    <!-- ==========================================
+         VIEW 2: LOGIN & OTP VERIFICATION
+         ========================================== -->
+    <section id="view-login" class="spa-view">
+      <div class="auth-container">
+        <div class="glass-card auth-card">
+          <div class="auth-header">
+            <img src="assets/images/logo.svg" alt="Codenexa Logo">
+            <h2>Client Portal Login</h2>
+            <p>Enter your credentials to securely submit & track project requirements.</p>
+          </div>
+
+          <!-- STEP 1: LOGIN INPUT FORM -->
+          <div id="auth-step-login">
+            <div class="auth-tabs">
+              <button class="tab-btn active" id="tab-email" data-type="email">
+                <i class="fa-regular fa-envelope"></i> Email Address
+              </button>
+              <button class="tab-btn" id="tab-mobile" data-type="mobile">
+                <i class="fa-solid fa-mobile-screen"></i> Mobile Number
+              </button>
+            </div>
+
+            <form id="form-send-otp">
+              <!-- Email Input Group -->
+              <div class="form-group" id="group-email">
+                <label class="form-label" for="login-email">Email Address</label>
+                <div class="input-wrapper">
+                  <i class="fa-regular fa-envelope input-icon"></i>
+                  <input type="email" id="login-email" class="form-control" placeholder="name@company.com" required>
+                </div>
+              </div>
+
+              <!-- Mobile Input Group -->
+              <div class="form-group" id="group-mobile" style="display: none;">
+                <label class="form-label" for="login-mobile">Mobile Number (With Country Code)</label>
+                <div class="input-wrapper">
+                  <i class="fa-solid fa-phone input-icon"></i>
+                  <input type="tel" id="login-mobile" class="form-control" placeholder="+91 8838303167">
+                </div>
+              </div>
+
+              <div class="demo-otp-badge">
+                <i class="fa-solid fa-key"></i> Demo Verification Code: <strong>123456</strong>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block btn-lg" id="btn-generate-otp">
+                <i class="fa-solid fa-paper-plane"></i> Generate OTP
+              </button>
+            </form>
+          </div>
+
+          <!-- STEP 2: OTP VERIFICATION FORM -->
+          <div id="auth-step-otp" style="display: none;">
+            <div style="text-align: center; margin-bottom: 1.5rem;">
+              <span style="font-size: 0.9rem; color: var(--text-muted);">Verification code sent to:</span>
+              <div id="otp-sent-target" style="font-weight: 700; color: var(--primary-lime); font-size: 1.05rem;">user@example.com</div>
+            </div>
+
+            <form id="form-verify-otp">
+              <div class="otp-container">
+                <input type="text" class="otp-input" maxlength="1" pattern="[0-9]" inputmode="numeric" required autofocus>
+                <input type="text" class="otp-input" maxlength="1" pattern="[0-9]" inputmode="numeric" required>
+                <input type="text" class="otp-input" maxlength="1" pattern="[0-9]" inputmode="numeric" required>
+                <input type="text" class="otp-input" maxlength="1" pattern="[0-9]" inputmode="numeric" required>
+                <input type="text" class="otp-input" maxlength="1" pattern="[0-9]" inputmode="numeric" required>
+                <input type="text" class="otp-input" maxlength="1" pattern="[0-9]" inputmode="numeric" required>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block btn-lg" id="btn-verify-otp">
+                <i class="fa-solid fa-shield-check"></i> Verify & Proceed
+              </button>
+
+              <div class="otp-timer-box">
+                <span id="otp-timer-text">Resend code in: <strong id="timer-count">60</strong>s</span>
+                <button type="button" class="btn-link" id="btn-resend-otp" disabled>Resend OTP</button>
+              </div>
+
+              <div style="text-align: center; margin-top: 1rem;">
+                <button type="button" class="btn-link" id="btn-back-to-login" style="color: var(--text-muted);">
+                  <i class="fa-solid fa-arrow-left"></i> Change Email / Mobile
+                </button>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==========================================
+         VIEW 3: REQUIREMENT FORM ("Tell Us What You Need")
+         ========================================== -->
+    <section id="view-requirement" class="spa-view requirement-section">
+      <div class="container">
+        <div class="glass-card form-card">
+          
+          <div class="form-header-box">
+            <div style="display: flex; align-items: center; justify-content: center; gap: 0.5rem; color: var(--primary-lime); font-weight: 600; font-size: 0.9rem; margin-bottom: 0.4rem;">
+              <i class="fa-solid fa-circle-check"></i> Authentication Verified
+            </div>
+            <h2>Tell Us What You Need</h2>
+            <p>Fill in your project specifications and our solution architects will analyze your requirements immediately.</p>
+          </div>
+
+          <form id="form-requirement">
+            
+            <!-- SECTION A: PERSONAL & COMPANY DETAILS -->
+            <div class="form-grid-2" style="margin-bottom: 2rem;">
+              <div class="form-group">
+                <label class="form-label" for="req-name">Full Name *</label>
+                <div class="input-wrapper">
+                  <i class="fa-regular fa-user input-icon"></i>
+                  <input type="text" id="req-name" class="form-control" placeholder="John Doe" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="req-email">Email Address *</label>
+                <div class="input-wrapper">
+                  <i class="fa-regular fa-envelope input-icon"></i>
+                  <input type="email" id="req-email" class="form-control" placeholder="john@company.com" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="req-phone">Contact Number *</label>
+                <div class="input-wrapper">
+                  <i class="fa-solid fa-phone input-icon"></i>
+                  <input type="tel" id="req-phone" class="form-control" placeholder="+91 8838303167" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="req-company">Company / Organization Name</label>
+                <div class="input-wrapper">
+                  <i class="fa-solid fa-building input-icon"></i>
+                  <input type="text" id="req-company" class="form-control" placeholder="Acme Technologies Corp">
+                </div>
+              </div>
+            </div>
+
+            <!-- SECTION B: REQUIREMENT TYPE SELECTION -->
+            <div class="form-group full-width" style="margin-bottom: 2.2rem;">
+              <label class="form-label">Requirement Type *</label>
+              <div class="req-type-grid">
+                <!-- 1. New Website -->
+                <div class="req-type-card">
+                  <input type="radio" name="req_type" id="type-new-web" value="New Website" checked>
+                  <label class="req-type-label" for="type-new-web">
+                    <i class="fa-solid fa-globe icon"></i>
+                    <span>New Website</span>
+                  </label>
+                </div>
+                <!-- 2. Existing Website Upgrade -->
+                <div class="req-type-card">
+                  <input type="radio" name="req_type" id="type-upgrade-web" value="Existing Website Upgrade">
+                  <label class="req-type-label" for="type-upgrade-web">
+                    <i class="fa-solid fa-arrow-up-right-dots icon"></i>
+                    <span>Website Upgrade</span>
+                  </label>
+                </div>
+                <!-- 3. Mobile App -->
+                <div class="req-type-card">
+                  <input type="radio" name="req_type" id="type-mobile-app" value="Mobile App">
+                  <label class="req-type-label" for="type-mobile-app">
+                    <i class="fa-solid fa-mobile-screen icon"></i>
+                    <span>Mobile App</span>
+                  </label>
+                </div>
+                <!-- 4. UI/UX Design -->
+                <div class="req-type-card">
+                  <input type="radio" name="req_type" id="type-ui-ux" value="UI/UX Design">
+                  <label class="req-type-label" for="type-ui-ux">
+                    <i class="fa-solid fa-pen-nib icon"></i>
+                    <span>UI/UX Design</span>
+                  </label>
+                </div>
+                <!-- 5. Canva Design -->
+                <div class="req-type-card">
+                  <input type="radio" name="req_type" id="type-canva" value="Canva Design">
+                  <label class="req-type-label" for="type-canva">
+                    <i class="fa-solid fa-palette icon"></i>
+                    <span>Canva Design</span>
+                  </label>
+                </div>
+                <!-- 6. AI Generated Video -->
+                <div class="req-type-card">
+                  <input type="radio" name="req_type" id="type-ai-video" value="AI Generated Video">
+                  <label class="req-type-label" for="type-ai-video">
+                    <i class="fa-solid fa-video icon"></i>
+                    <span>AI Video</span>
+                  </label>
+                </div>
+                <!-- 7. AI Application -->
+                <div class="req-type-card">
+                  <input type="radio" name="req_type" id="type-ai-app" value="AI Application">
+                  <label class="req-type-label" for="type-ai-app">
+                    <i class="fa-solid fa-robot icon"></i>
+                    <span>AI Application</span>
+                  </label>
+                </div>
+                <!-- 8. Digital Marketing -->
+                <div class="req-type-card">
+                  <input type="radio" name="req_type" id="type-marketing" value="Digital Marketing">
+                  <label class="req-type-label" for="type-marketing">
+                    <i class="fa-solid fa-chart-line icon"></i>
+                    <span>Digital Marketing</span>
+                  </label>
+                </div>
+                <!-- 9. Other -->
+                <div class="req-type-card">
+                  <input type="radio" name="req_type" id="type-other" value="Other">
+                  <label class="req-type-label" for="type-other">
+                    <i class="fa-solid fa-cubes icon"></i>
+                    <span>Other Services</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <!-- SECTION C: PROJECT DETAILS -->
+            <div class="form-group full-width">
+              <label class="form-label" for="req-title">Project Title *</label>
+              <div class="input-wrapper">
+                <input type="text" id="req-title" class="form-control" style="padding-left: 1.1rem;" placeholder="e.g. Next-Gen Enterprise E-Commerce SaaS Portal" required>
+              </div>
+            </div>
+
+            <div class="form-group full-width">
+              <label class="form-label" for="req-details">Detailed Requirements / Message *</label>
+              <textarea id="req-details" class="form-control" placeholder="Describe your key features, target audience, technical specifications, and specific goals..." required></textarea>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label class="form-label" for="req-url">Website / Reference URL (Optional)</label>
+                <div class="input-wrapper">
+                  <i class="fa-solid fa-link input-icon"></i>
+                  <input type="url" id="req-url" class="form-control" placeholder="https://example.com">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="req-budget">Estimated Budget Range *</label>
+                <select id="req-budget" class="form-control" required>
+                  <option value="" disabled selected>Select Budget...</option>
+                  <option value="Under $500 (₹40,000)">Under $500 (₹40,000)</option>
+                  <option value="$500 - $1,500 (₹40,000 - ₹1.2 Lakhs)">$500 - $1,500 (₹40,000 - ₹1.2 Lakhs)</option>
+                  <option value="$1,500 - $5,000 (₹1.2 Lakhs - ₹4 Lakhs)">$1,500 - $5,000 (₹1.2 Lakhs - ₹4 Lakhs)</option>
+                  <option value="$5,000+ (₹4 Lakhs+)">$5,000+ (Enterprise Level)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label class="form-label" for="req-deadline">Expected Deadline *</label>
+                <select id="req-deadline" class="form-control" required>
+                  <option value="" disabled selected>Select Timeline...</option>
+                  <option value="Urgent (1 - 2 Weeks)">Urgent (1 - 2 Weeks)</option>
+                  <option value="Standard (1 Month)">Standard (1 Month)</option>
+                  <option value="Comprehensive (2 - 3 Months)">Comprehensive (2 - 3 Months)</option>
+                  <option value="Flexible / Ongoing">Flexible / Ongoing</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Preferred Contact Method *</label>
+                <div class="radio-options-group">
+                  <div class="radio-pill">
+                    <input type="radio" name="contact_method" id="method-email" value="Email" checked>
+                    <label class="radio-pill-label" for="method-email">
+                      <i class="fa-regular fa-envelope"></i> Email
+                    </label>
+                  </div>
+                  <div class="radio-pill">
+                    <input type="radio" name="contact_method" id="method-whatsapp" value="WhatsApp">
+                    <label class="radio-pill-label" for="method-whatsapp">
+                      <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                    </label>
+                  </div>
+                  <div class="radio-pill">
+                    <input type="radio" name="contact_method" id="method-phone" value="Phone Call">
+                    <label class="radio-pill-label" for="method-phone">
+                      <i class="fa-solid fa-phone"></i> Phone Call
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- SUBMIT BUTTON -->
+            <div style="margin-top: 2rem;">
+              <button type="submit" class="btn btn-primary btn-block btn-lg" id="btn-submit-requirement">
+                <i class="fa-solid fa-paper-plane"></i> Submit Requirement
+              </button>
+            </div>
+
+          </form>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==========================================
+         VIEW 4: SUCCESS & CONFIRMATION PAGE
+         ========================================== -->
+    <section id="view-success" class="spa-view">
+      <div class="container">
+        <div class="glass-card success-container">
+          <div class="success-icon-box">
+            <i class="fa-solid fa-check"></i>
+          </div>
+          <h2>Requirement Submitted Successfully!</h2>
+          <p style="color: var(--text-muted);">Thank you for choosing Codenexa. Our team is already reviewing your proposal.</p>
+          
+          <div class="ticket-badge" id="ticket-number-display">
+            Reference Ticket: CNX-94821
+          </div>
+
+          <div class="notification-status-list">
+            <div class="status-item">
+              <span class="check"><i class="fa-solid fa-circle-check"></i></span>
+              <span>Full Requirement details dispatched to <strong>codenexa11@gmail.com</strong></span>
+            </div>
+            <div class="status-item">
+              <span class="check"><i class="fa-solid fa-circle-check"></i></span>
+              <span>Instant WhatsApp notification prepared for <strong>+91 8838303167</strong></span>
+            </div>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 1rem; margin-top: 2rem;">
+            <a href="#" id="btn-open-whatsapp" target="_blank" class="btn btn-primary btn-lg" style="background: linear-gradient(135deg, #25D366 0%, #128C7E 100%); color: #fff;">
+              <i class="fa-brands fa-whatsapp" style="font-size: 1.4rem;"></i> Chat With Us On WhatsApp Now
+            </a>
+
+            <button class="btn btn-secondary" id="btn-new-requirement">
+              <i class="fa-solid fa-plus"></i> Submit Another Requirement
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================
+       SITE FOOTER
+       ========================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 2rem;">
+        <a href="#" class="brand-logo">
+          <img src="assets/images/logo.svg" alt="Codenexa Logo">
+        </a>
+        <div style="display: flex; gap: 1.5rem; color: var(--text-muted); font-size: 0.9rem;">
+          <span><i class="fa-regular fa-envelope"></i> codenexa11@gmail.com</span>
+          <span><i class="fa-brands fa-whatsapp"></i> +91 8838303167</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Codenexa Technologies. All rights reserved. Built with precision and innovation.
+      </div>
+    </div>
+  </footer>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- JAVASCRIPT MODULES -->
+  <script src="js/api-client.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/requirement.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

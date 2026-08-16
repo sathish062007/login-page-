@@ -1,0 +1,25 @@
+{
+  "name": "codenexa-corporate-website",
+  "version": "1.0.0",
+  "description": "Premium Corporate IT Website & Requirement Portal for Codenexa",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "nodemailer": "^6.9.13"
+  },
+  "keywords": [
+    "codenexa",
+    "corporate-it",
+    "web-development",
+    "ai-apps",
+    "saas"
+  ],
+  "author": "Codenexa Team",
+  "license": "ISC"
+}
